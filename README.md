@@ -1,6 +1,10 @@
 # make-fun-repost-bounty
 
-Entry for a make.fun X repost bounty.
+[![make.fun · boost-x-daily-20261207-2000](https://make.fun/badge/boost-x-daily-20261207-2000.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261207-2000/gusienelson819-maker/make-fun-repost-bounty/rank.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261207-2000/gusienelson819-maker/make-fun-repost-bounty/reward.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000)
+
+Entry for make.fun's [Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261207-2000) bounty.
 
 `POSTS.json` lists the four X posts submitted for this bounty:
 
