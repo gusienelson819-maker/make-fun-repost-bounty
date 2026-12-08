@@ -18,7 +18,10 @@ if (
     (post) =>
       typeof post === "string" &&
       /^https:\/\/x\.com\/[^/]+\/status\/\d+$/.test(post),
-  )
+  ) ||
+  new Set(data.posts).size !== data.posts.length ||
+  new Set(data.posts.map((post) => new URL(post as string).pathname.split("/")[1]))
+    .size !== 1
 ) {
   throw new Error(
     'POSTS.json must contain {"posts": ["https://x.com/<handle>/status/<id>", ...]} with up to four posts.',
